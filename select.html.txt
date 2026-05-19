@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Content Type - 3D Adult World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="scanlines"></div>
+        <div class="glitch-overlay"></div>
+        
+        <header class="page-header">
+            <div class="logo">
+                <span class="logo-text">3D<span class="highlight">ADULT</span>WORLD</span>
+            </div>
+            <div class="progress-indicator">
+                <div class="step active"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+            </div>
+        </header>
+        
+        <main class="select-content">
+            <h2 class="page-title">SELECT YOUR CONTENT TYPE</h2>
+            <p class="page-subtitle">Choose what you're interested in exploring today</p>
+            
+            <div class="content-options">
+                <a href="prefs.html?type=magazines" class="content-card magazines">
+                    <div class="card-image">
+                        <div class="image-placeholder">📚</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>3D MAGAZINES</h3>
+                        <p>High-quality rendered adult magazines with stunning visuals</p>
+                        <div class="card-stats">
+                            <span>500+ Issues</span>
+                            <span>Weekly Updates</span>
+                        </div>
+                    </div>
+                    <div class="card-glow"></div>
+                </a>
+                
+                <a href="prefs.html?type=games" class="content-card games">
+                    <div class="card-image">
+                        <div class="image-placeholder">🎮</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>ADULT GAMES</h3>
+                        <p>Interactive adult games and simulators with immersive gameplay</p>
+                        <div class="card-stats">
+                            <span>100+ Titles</span>
+                            <span>VR Compatible</span>
+                        </div>
+                    </div>
+                    <div class="card-glow"></div>
+                </a>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 3D Adult World. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

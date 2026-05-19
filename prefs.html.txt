@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Preferences - 3D Adult World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="scanlines"></div>
+        <div class="glitch-overlay"></div>
+        
+        <header class="page-header">
+            <div class="logo">
+                <span class="logo-text">3D<span class="highlight">ADULT</span>WORLD</span>
+            </div>
+            <div class="progress-indicator">
+                <div class="step active"></div>
+                <div class="step active"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+            </div>
+        </header>
+        
+        <main class="prefs-content">
+            <h2 class="page-title">SELECT YOUR PREFERENCES</h2>
+            <p class="page-subtitle">Choose categories that interest you (select at least one)</p>
+            
+            <div class="preferences-grid">
+                <div class="preference-tag" data-category="step-family">
+                    <span class="tag-icon">👨‍👩‍👧‍👦</span>
+                    <span class="tag-text">Step Family</span>
+                </div>
+                <div class="preference-tag" data-category="office">
+                    <span class="tag-icon">💼</span>
+                    <span class="tag-text">Office</span>
+                </div>
+                <div class="preference-tag" data-category="big-boobs">
+                    <span class="tag-icon">🍈</span>
+                    <span class="tag-text">Big Boobs</span>
+                </div>
+                <div class="preference-tag" data-category="big-ass">
+                    <span class="tag-icon">🍑</span>
+                    <span class="tag-text">Big Ass</span>
+                </div>
+                <div class="preference-tag" data-category="milf">
+                    <span class="tag-icon">👩</span>
+                    <span class="tag-text">MILF</span>
+                </div>
+                <div class="preference-tag" data-category="teen">
+                    <span class="tag-icon">👧</span>
+                    <span class="tag-text">Teen</span>
+                </div>
+                <div class="preference-tag" data-category="anal">
+                    <span class="tag-icon">🍑</span>
+                    <span class="tag-text">Anal</span>
+                </div>
+                <div class="preference-tag" data-category="oral">
+                    <span class="tag-icon">👄</span>
+                    <span class="tag-text">Oral</span>
+                </div>
+                <div class="preference-tag" data-category="group">
+                    <span class="tag-icon">👥</span>
+                    <span class="tag-text">Group</span>
+                </div>
+                <div class="preference-tag" data-category="solo">
+                    <span class="tag-icon">👤</span>
+                    <span class="tag-text">Solo</span>
+                </div>
+                <div class="preference-tag" data-category="bdsm">
+                    <span class="tag-icon">⛓️</span>
+                    <span class="tag-text">BDSM</span>
+                </div>
+                <div class="preference-tag" data-category="cosplay">
+                    <span class="tag-icon">🎭</span>
+                    <span class="tag-text">Cosplay</span>
+                </div>
+            </div>
+            
+            <div class="continue-container">
+                <a href="

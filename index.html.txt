@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Adult World - Premium Content</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="scanlines"></div>
+        <div class="glitch-overlay"></div>
+        
+        <header class="hero">
+            <div class="logo">
+                <span class="logo-text">3D<span class="highlight">ADULT</span>WORLD</span>
+            </div>
+            
+            <div class="hero-content">
+                <h1 class="glitch" data-text="EXPERIENCE THE FUTURE OF ADULT ENTERTAINMENT">
+                    EXPERIENCE THE FUTURE OF ADULT ENTERTAINMENT
+                </h1>
+                <p class="tagline">Premium 3D magazines and adult games in stunning quality</p>
+                
+                <div class="cta-container">
+                    <a href="select.html" class="cta-button">
+                        <span>GET FREE ACCESS</span>
+                        <div class="button-glow"></div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">📚</div>
+                    <h3>3D Magazines</h3>
+                    <p>High-quality rendered content</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Adult Games</h3>
+                    <p>Interactive experiences</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔞</div>
+                    <h3>Exclusive Content</h3>
+                    <p>Premium adult entertainment</p>
+                </div>
+            </div>
+        </header>
+        
+        <footer>
+            <p>&copy; 2026 3D Adult World. All rights reserved.</p>
+            <p>18+ Only | By entering you confirm you are of legal age</p>
+        </footer>
+    </div>
+</body>
+</html>
